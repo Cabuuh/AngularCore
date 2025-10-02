@@ -1,0 +1,42 @@
+<main class="main">
+  <header-layout/>
+<!--  <div class="login-box">-->
+<!--    <h2>Đăng nhập</h2>-->
+
+<!--    <label for="username">Tên đăng nhập</label>-->
+<!--    <input id="username" type="text" [(ngModel)]="username" placeholder="Nhập username">-->
+
+<!--    <label for="password">Mật khẩu</label>-->
+<!--    <input id="password" type="password" [(ngModel)]="password" placeholder="Nhập password">-->
+
+<!--    <button (click)="login()">Đăng nhập</button>-->
+
+<!--    <p> Username: {{ username }}</p>-->
+<!--    <p> Password: {{ password }}</p>-->
+<!--  </div>-->
+
+  <div class="wrapper-cart">
+    <h1>Shopping Cart</h1>
+
+    <div class="group-cart">
+      <div class="header-cart">
+        <div class="col-1">Image</div>
+        <div class="col-2">Name</div>
+        <div class="col-3">Price</div>
+        <div class="col-4">Action</div>
+      </div>
+      <div class="body-cart">
+        <div class="row-cart">
+          <div class="col-1"><img src="assets/images/shoes1.jpeg" alt="ananas" width="50px" height="auto"></div>
+          <div class="col-2">Ananas Sun</div>
+          <div class="col-3">300$</div>
+          <div class="col-4">
+            <div class="btn-main"><img src="assets/images/bin.png" alt="delete" width="30px" height="auto"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</main>
+
+<router-outlet />
